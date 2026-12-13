@@ -9,6 +9,7 @@ An automated archive of firmware images for the Galaxy Buds family. Flashable wi
 
 ## Table of contents
 
+- [SM-U600](#galaxy-buds-on-sm-u600)
 - [SM-R540](#galaxy-buds4-sm-r540)
 - [SM-R530](#galaxy-buds3-sm-r530)
 - [SM-R510](#galaxy-buds2-pro-sm-r510)
@@ -22,6 +23,12 @@ An automated archive of firmware images for the Galaxy Buds family. Flashable wi
 - [SM-R190](#galaxy-buds-pro-sm-r190)
 - [SM-R175](#galaxy-buds-sm-r175)
 - [SM-R170](#galaxy-buds-sm-r170)
+
+## Galaxy Buds On (SM-U600)
+
+| Build | Year | Month | Revision |
+| ----- | ---- | ----- | -------- |
+| [`U600XXU0AZK4`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/U600/FOTA_U600XXU0AZK4.bin) | 2026 | November | 4 |
 
 ## Galaxy Buds4 (SM-R540)
 
