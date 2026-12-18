@@ -10,8 +10,8 @@ An automated archive of firmware images for the Galaxy Buds family. Flashable wi
 ## Table of contents
 
 - [SM-U600](#galaxy-buds-on-sm-u600)
-- [SM-R640](#galaxy-buds4-pro-sm-r640)
 - [SM-R630](#galaxy-buds3-pro-sm-r630)
+- [SM-R640](#galaxy-buds4-pro-sm-r640)
 - [SM-R540](#galaxy-buds4-sm-r540)
 - [SM-R530](#galaxy-buds3-sm-r530)
 - [SM-R510](#galaxy-buds2-pro-sm-r510)
@@ -30,13 +30,6 @@ An automated archive of firmware images for the Galaxy Buds family. Flashable wi
 | ----- | ---- | ----- | -------- |
 | [`U600XXU0AZK4`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/U600/FOTA_U600XXU0AZK4.bin) | 2026 | November | 4 |
 
-## Galaxy Buds4 Pro (SM-R640)
-
-| Build | Year | Month | Revision |
-| ----- | ---- | ----- | -------- |
-| [`R640XXU0AZK3`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/R640/FOTA_R640XXU0AZK3.bin) | 2026 | November | 3 |
-| [`R640XXU0AZD2`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/R640/FOTA_R640XXU0AZD2.bin) | 2026 | April | 2 |
-
 ## Galaxy Buds3 Pro (SM-R630)
 
 | Build | Year | Month | Revision |
@@ -51,6 +44,13 @@ An automated archive of firmware images for the Galaxy Buds family. Flashable wi
 | [`R630XXU0AYB3`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/R630/FOTA_R630XXU0AYB3.bin) | 2025 | February | 3 |
 | [`R630XXU0AXJ1`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/R630/FOTA_R630XXU0AXJ1.bin) | 2024 | October | 1 |
 | [`R630XXU0AXG5`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/R630/FOTA_R630XXU0AXG5.bin) | 2024 | July | 5 |
+
+## Galaxy Buds4 Pro (SM-R640)
+
+| Build | Year | Month | Revision |
+| ----- | ---- | ----- | -------- |
+| [`R640XXU0AZK3`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/R640/FOTA_R640XXU0AZK3.bin) | 2026 | November | 3 |
+| [`R640XXU0AZD2`](https://github.com/timschneeb/galaxy-buds-firmware-archive/raw/main/R640/FOTA_R640XXU0AZD2.bin) | 2026 | April | 2 |
 
 ## Galaxy Buds4 (SM-R540)
 
